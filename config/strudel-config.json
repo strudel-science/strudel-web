@@ -134,12 +134,6 @@
           "layoutComponent": "PageLayout"
         },
         {
-          "name": "Tutorials",
-          "path": "/design-system/tutorials",
-          "markdownId": "design-system-tutorials",
-          "layoutComponent": "PageLayout"
-        },
-        {
           "name": "Release Status",
           "path": "/design-system/release-status",
           "markdownId": "design-system-release-status",
