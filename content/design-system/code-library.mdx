@@ -1,7 +1,7 @@
 ---
 id: 'design-system-code-library'
 title: 'STRUDEL Kit'
-subtitle: 'Code templates for scientific task flow UIs'
+subtitle: 'Composable starter kit for building web apps for science and research'
 ---
 import { Link as MuiLink, Button, Stack } from '@mui/material';
 import ArticleIcon from '@mui/icons-material/Article';
@@ -10,7 +10,7 @@ import { Hero } from '/src/components/Hero';
 import { PageContainer } from '/src/components/PageContainer';
 
 <Hero>
-  STRUDEL Kit is a React-based JavaScript library for building scientific UIs based on the STRUDEL Design System and Task Flows. The library provides scaffolding and templates to help scientific teams jumpstart their adaptation and use of common task flows in their products.
+  STRUDEL Kit is a web development starter kit for building web apps and UIs for science and research. Built out of a desire to share and streamline best practices in UX design and web development, STRUDEL Kit gives research teams a reliable place to start turning designs into coded web apps. It is an ideal starting point and guardrail for teams that leverage AI assistants to develop their applications.
 
   <Stack
     direction="row"
@@ -29,29 +29,22 @@ import { PageContainer } from '/src/components/PageContainer';
   </Stack>
 </Hero>
 <PageContainer>
-  STRUDEL Kit is made up of two main products: **strudel-cli**, a command-line tool for quickly generating Task Flow template code, and the **STRUDEL React templates**, code templates for building STRUDEL Task Flows using the React web library. Check out the list of resources below to start learning the skills you need to get started building web applicaitons with STRUDEL Kit.
+## Quickstart
 
-  **STRUDEL Kit**
+Generate a frontend base-app from the [template](https://strudel.science/strudel-kit/docs/templates):
 
-  - [Introduction and Getting Started](https://strudel.science/strudel-kit/docs/)
-  - [Tutorials](https://strudel.science/design-system/tutorials/)
-  - [Community Discussions](https://github.com/orgs/strudel-science/discussions)
-  - [Tips and Tricks for Leveraging AI Assistants](https://strudel.science/strudel-kit/docs/usage-with-ai)
+```bash
+npx tiged@latest strudel-science/strudel-kit/templates/fastapi-react/frontend my-frontend-app
+```
 
-  **Web Development**
+```bash
+cd my-frontend-app
+```
 
-  - [Beginner's Guide to React](https://egghead.io/courses/the-beginner-s-guide-to-react)
-  - [Learn React: Describing the UI](https://react.dev/learn/describing-the-ui)
-  - [Learn TypeScript](https://www.typescriptlang.org/docs/)
+Add what you need from the [STRUDEL registry](https://strudel.science/strudel-kit/docs/task-flows):
 
-  **Material UI**
+```bash
+npx shadcn@latest add @strudel/explore-data
+```
 
-  - [Getting Started with Material UI](https://mui.com/material-ui/getting-started/)
-  - [MUI Components](https://mui.com/material-ui/all-components/)
-  - [Theming in MUI](https://mui.com/material-ui/customization/theming/)
-  - [MUI X Data Grid](https://mui.com/x/react-data-grid/)
-
-  **Data Visualization**
-
-  - [Plotly in React](https://plotly.com/javascript/react/)
 </PageContainer> 
