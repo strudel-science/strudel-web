@@ -10,7 +10,7 @@ import AssignmentTurnedInIcon from '@mui/icons-material/AssignmentTurnedIn';
 import BaseLayout from './BaseLayout';
 import { PageHeader } from '../PageHeader';
 import { HeadProps, PageProps } from 'gatsby';
-import { Button } from 'gatsby-theme-material-ui';
+import { Button } from '../Button';
 import { StyledMarkdown } from '../StyledMarkdown';
 import Seo from '../Seo';
 import { PageContainer } from '../PageContainer';

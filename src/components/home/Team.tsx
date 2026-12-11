@@ -5,13 +5,6 @@ import { HomeSectionTitle } from './HomeSection/HomeSectionTitle';
 import { StaticImage } from 'gatsby-plugin-image';
 
 export const Team: React.FC = () => {
-  const memberImageProps = {
-    width: 125,
-    height: 125,
-    imgStyle: {
-      borderRadius: '50%'
-    }
-  }
   return (
     <HomeSection variant="dark" borderPosition="right">
       <Stack spacing={3}>
@@ -26,7 +19,9 @@ export const Team: React.FC = () => {
               <StaticImage
                 alt="STRUDEL team member photo"
                 src="../../../content/images/wallpaper.jpg"
-                {...memberImageProps}
+                width={125}
+                height={125}
+                imgStyle={{ borderRadius: '50%' }}
               />
             )}
           />
@@ -37,7 +32,9 @@ export const Team: React.FC = () => {
               <StaticImage
                 alt="STRUDEL team member photo"
                 src="../../../content/images/wallpaper.jpg"
-                {...memberImageProps}
+                width={125}
+                height={125}
+                imgStyle={{ borderRadius: '50%' }}
               />
             )}
           />
@@ -48,7 +45,9 @@ export const Team: React.FC = () => {
               <StaticImage
                 alt="STRUDEL team member photo"
                 src="../../../content/images/wallpaper.jpg"
-                {...memberImageProps}
+                width={125}
+                height={125}
+                imgStyle={{ borderRadius: '50%' }}
               />
             )}
           />
@@ -59,7 +58,9 @@ export const Team: React.FC = () => {
               <StaticImage
                 alt="STRUDEL team member photo"
                 src="../../../content/images/wallpaper.jpg"
-                {...memberImageProps}
+                width={125}
+                height={125}
+                imgStyle={{ borderRadius: '50%' }}
               />
             )}
           />
@@ -70,7 +71,9 @@ export const Team: React.FC = () => {
               <StaticImage
                 alt="STRUDEL team member photo"
                 src="../../../content/images/wallpaper.jpg"
-                {...memberImageProps}
+                width={125}
+                height={125}
+                imgStyle={{ borderRadius: '50%' }}
               />
             )}
           />
@@ -81,7 +84,9 @@ export const Team: React.FC = () => {
               <StaticImage
                 alt="STRUDEL team member photo"
                 src="../../../content/images/wallpaper.jpg"
-                {...memberImageProps}
+                width={125}
+                height={125}
+                imgStyle={{ borderRadius: '50%' }}
               />
             )}
           />

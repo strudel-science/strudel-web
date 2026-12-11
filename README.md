@@ -25,7 +25,7 @@ The Scientific sofTware Research for User experience, Design, Engagement, and Le
 | `/content` | Contains markdown (.mdx) files that can be turned into pages. |
 | `/content/images` | Contains images that are used in markdown files or other areas of the website. |
 | `/src/components` | React components that are reused across the website. |
-| `/src/gatsby-theme-material-ui-top-layout` | Contains `theme.ts` which configures the material ui theme for the site (e.g. palette, spacing, component defaults). |
+| `/src/theme.ts` | Configures the Material UI theme for the site (e.g. palette, spacing, component defaults). |
 | `/src/pages` | Gatsby Page components that are automatically added to the routing tree (but not the navigation config). |
 
 ## Contributing and Deploying
@@ -185,9 +185,8 @@ This website is built with [Gatsby](https://www.gatsbyjs.com/docs), a React-base
 
     ```shell
     cd strudel-web
-    npm install --legacy-peer-deps
+    npm install
     ```
-    The `--legacy-peer-deps` flag is required any time you use `npm install` in this repo. This is because the gatsby-theme-material-ui library does not fully support gatsby 5.x.x yet, however there are currently no issues using them together.
 
 2.  **Start developing.**
 

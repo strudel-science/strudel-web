@@ -8,7 +8,7 @@ import { PageHeader } from '../components/PageHeader';
 import BaseLayout from '../components/layouts/BaseLayout';
 import { ContentCard } from '../components/ContentCard';
 import { ResponsiveImageWrapper } from '../components/ResponsiveImageWrapper';
-import { Button } from 'gatsby-theme-material-ui';
+import { Button } from '../components/Button';
 import { PageContainer } from '../components/PageContainer';
 import { GalleryFrontmatter } from '../types/strudel-config';
 import dayjs from 'dayjs';

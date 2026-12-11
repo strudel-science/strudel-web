@@ -2,7 +2,7 @@ import * as React from 'react';
 import { Box, Grid, Stack, Typography } from '@mui/material';
 import ArrowForwardIcon from '@mui/icons-material/ArrowForward';
 import { HomeSection } from './HomeSection/HomeSection';
-import { Button } from 'gatsby-theme-material-ui';
+import { Button } from '../Button';
 import { HomeSectionDescription } from './HomeSection/HomeSectionDescription';
 import { HomeSectionTitle } from './HomeSection/HomeSectionTitle';
 import { HomeSectionGrid } from './HomeSection/HomeSectionGrid';

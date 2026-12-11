@@ -7,7 +7,7 @@ import BaseLayout from './BaseLayout';
 import { PageProps, Link, HeadProps } from 'gatsby';
 import { PageHeader } from '../PageHeader';
 import { Hero } from '../Hero';
-import { Button } from 'gatsby-theme-material-ui';
+import { Button } from '../Button';
 import { StyledMarkdown } from '../StyledMarkdown';
 import { PageContainer } from '../PageContainer';
 import Seo from '../Seo';
