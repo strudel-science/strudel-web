@@ -14,7 +14,7 @@ import utc from 'dayjs/plugin/utc';
 import timezone from 'dayjs/plugin/timezone';
 import advancedFormat from 'dayjs/plugin/advancedFormat'
 import { ResponsiveImageWrapper } from '../ResponsiveImageWrapper';
-import { Button } from 'gatsby-theme-material-ui';
+import { Button } from '../Button';
 import { Hero } from '../Hero';
 import { PhotoProvider, PhotoView } from 'react-photo-view';
 import { arrayToSentence, getImageFromFileNode } from '../../utils/utils';

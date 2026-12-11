@@ -1,5 +1,4 @@
 import type { GatsbyConfig } from "gatsby"
-import { round } from "lodash"
 
 /**
  * Gatsby site configuration options and plugins
@@ -13,7 +12,7 @@ const config: GatsbyConfig = {
   },
   graphqlTypegen: true,
   plugins: [
-    'gatsby-theme-material-ui',
+    'gatsby-plugin-emotion',
     'gatsby-plugin-image',
     'gatsby-plugin-sharp',
     'gatsby-transformer-sharp',
@@ -63,7 +62,7 @@ const config: GatsbyConfig = {
             resolve: 'gatsby-remark-images',
             options: {
               maxWidth: 1200,
-              wrapperStyle: (fluidResult: any) => `flex:${round(fluidResult.aspectRatio, 2)};`,
+              wrapperStyle: (fluidResult: any) => `flex:${Math.round(fluidResult.aspectRatio * 100) / 100};`,
             },
           },
         ],

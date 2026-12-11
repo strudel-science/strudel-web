@@ -9,7 +9,7 @@ import BaseLayout from '../../../components/layouts/BaseLayout';
 import { Hero } from '../../../components/Hero';
 import { ContentCard } from '../../../components/ContentCard';
 import { ResponsiveImageWrapper } from '../../../components/ResponsiveImageWrapper';
-import { Button } from 'gatsby-theme-material-ui';
+import { Button } from '../../../components/Button';
 import { PageContainer } from '../../../components/PageContainer';
 import { ContentStepper, ContentStep } from '../../../components/ContentStepper';
 import { GatsbyImage } from 'gatsby-plugin-image';
